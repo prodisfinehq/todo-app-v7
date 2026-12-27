@@ -1,0 +1,14 @@
+{
+  "name": "todo-app-v7",
+  "version": "7.0.0",
+  "description": "A todo app. A demo for prodisfine.com",
+  "private": true,
+  "license": "ISC",
+  "type": "module",
+  "scripts": {
+    "start": "node src/server.js"
+  },
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}
